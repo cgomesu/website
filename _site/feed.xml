@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-28T14:36:55-03:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">CGomesu</title><subtitle>A blog and portfolio website built with Jekyll and hosted on Github Pages</subtitle><author><name>Carlos Gomes</name></author><entry><title type="html">Reflections - Searle’s chinese room experiment</title><link href="http://localhost:4000/blog/reflections-chinese-room/" rel="alternate" type="text/html" title="Reflections - Searle’s chinese room experiment" /><published>2026-11-01T12:00:00-03:00</published><updated>2026-11-01T12:00:00-03:00</updated><id>http://localhost:4000/blog/reflections-chinese-room</id><content type="html" xml:base="http://localhost:4000/blog/reflections-chinese-room/"><![CDATA[<h1 id="changelog">Changelog</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-28T15:38:33-03:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">CGomesu</title><subtitle>A blog and portfolio website built with Jekyll and hosted on Github Pages</subtitle><author><name>Carlos Gomes</name></author><entry><title type="html">Reflections - Searle’s chinese room experiment</title><link href="http://localhost:4000/blog/reflections-chinese-room/" rel="alternate" type="text/html" title="Reflections - Searle’s chinese room experiment" /><published>2026-11-01T12:00:00-03:00</published><updated>2026-11-01T12:00:00-03:00</updated><id>http://localhost:4000/blog/reflections-chinese-room</id><content type="html" xml:base="http://localhost:4000/blog/reflections-chinese-room/"><![CDATA[<h1 id="changelog">Changelog</h1>
 <p class="notice--info"><strong>November 1st, 2026</strong>: Publication of the original article</p>
 
 <h1 id="introduction">Introduction</h1>
@@ -44,7 +44,8 @@
 <p>I think the role of theories is to guide us (and predictive models, too) towards the contexts in which subsets of features are meaningful and how they relate to the entities of interest. Crucially, such an understanding can allow us to anticipate errors in predictive models—for example, to tell when a classifier is more prone to make false negatives than false positives because it relies mostly on low-level representations—as well as instantiate better models. The use of low- and high-level descriptors is, indeed, complementary. Using the human vs. not human classifier example mentioned berfore, one set of features tries to capture what makes us unique (high-level), while the other is concerned with the diversity of the human experience (low-level).</p>
 
 <p><a href="#" class="btn btn--light-outline btn--small">top</a></p>]]></content><author><name>Carlos Gomes</name></author><category term="blog" /><category term="science" /><category term="philosophy" /><category term="ml" /><category term="learning" /><category term="theory" /><category term="classification" /><category term="prediction" /></entry><entry><title type="html">Forge and XMage: The best free and open source rules engines for ‘Magic: the Gathering’</title><link href="http://localhost:4000/blog/forge-xmage-mtg/" rel="alternate" type="text/html" title="Forge and XMage: The best free and open source rules engines for ‘Magic: the Gathering’" /><published>2022-07-22T14:50:00-03:00</published><updated>2022-07-22T14:50:00-03:00</updated><id>http://localhost:4000/blog/forge-xmage-mtg</id><content type="html" xml:base="http://localhost:4000/blog/forge-xmage-mtg/"><![CDATA[<h1 id="changelog">Changelog</h1>
-<p class="notice--success"><strong>Jan 18th, 2025</strong>: Updated forge installer broken URLs.</p>
+<p class="notice--success"><strong>Nov 28th, 2026</strong>: Updated forge installer broken URLs once again and added link to the official website just in case.</p>
+<p class="notice--info"><strong>Jan 18th, 2025</strong>: Updated forge installer broken URLs.</p>
 <p class="notice--info"><strong>Dec 31st, 2023</strong>: Small update to fix typo in Forge’s installation section. Everything else seems to be up-to-date.</p>
 <p class="notice--info"><strong>Feb 1st, 2023</strong>: I updated the <a href="#installation-1">XMage installation instructions</a> to match the <em>beta</em> client instructions. This was necessary because the domain <code class="language-plaintext highlighter-rouge">xmage.de</code> has been offline for quite some time now, and the best alternative is to use the <code class="language-plaintext highlighter-rouge">xmage.today</code> domain, which hosts the beta client and a few public servers.</p>
 <p class="notice--info"><strong>Sep 21st, 2022</strong>: <a href="https://ko-fi.com/forgedonations">Forge is now accepting donations</a> via Ko-fi, so I updated the <a href="#contributing">Contributing</a> section accordingly.</p>
@@ -225,52 +226,26 @@ OpenJDK 64-Bit Server VM (build 11.0.15+10-post-Debian-1deb11u1, mixed mode, sha
   <li>
     <p><strong>Download and install Forge</strong></p>
 
-    <p>Forge for desktop has <strong>stable</strong> and <strong>snapshot</strong> releases.  As the name suggests, snapshot are edge releases that contain the latest changes from source that have not been thoroughly tested, while stable releases contain changes that have been tested before. Most users should favor the <strong>stable release</strong> over snapshot. The stable desktop releases can be found at the following website:</p>
+    <p class="notice--info">The <a href="https://card-forge.github.io/forge/">official Forge website</a> contains up-to-date instructions on how to install the application, in case the following instructions stop working for any reason.</p>
+
+    <p>Forge for desktop has <strong>stable</strong> and <strong>snapshot</strong> releases.  As the name suggests, snapshot are edge releases that contain the latest changes from source that have not been thoroughly tested, while stable releases contain changes that have been tested before. Most users should favor the <strong>stable release</strong> over snapshot. Both releases can be found at the following website:</p>
 
     <ul>
-      <li><a href="https://releases.cardforge.org/forge/forge-gui-desktop/">https://releases.cardforge.org/forge/forge-gui-desktop/</a></li>
+      <li><a href="https://github.com/Card-Forge/forge/releases/latest">https://github.com/Card-Forge/forge/releases/latest</a></li>
     </ul>
 
-    <p>then look for the latest release version (e.g., <code class="language-plaintext highlighter-rouge">1.6.53</code>), which you can check by looking at the dates or comparing against the <a href="https://github.com/Card-Forge/forge/tags">tags in the official repository</a>, and download then the associated <code class="language-plaintext highlighter-rouge">.tar.bz2</code> (and optionally, its <code class="language-plaintext highlighter-rouge">.md5</code> hash to make sure the downloaded file matches the remote). Alternatively, you might want to try the following to download the latest Forge tarball and hash via terminal:</p>
-
-    <ul>
-      <li>make sure <code class="language-plaintext highlighter-rouge">curl</code> and <code class="language-plaintext highlighter-rouge">jq</code> are installed:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt install curl jq
-</code></pre></div>        </div>
-      </li>
-      <li>move into this user’s Downloads dir:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd ~/Downloads/
-</code></pre></div>        </div>
-      </li>
-      <li>create a variable that stores de latest Forge version, according to the github repo:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>FORGE_LATEST=$(curl https://api.github.com/repos/Card-Forge/forge/tags | jq -r '.[0].name' | grep -oE "[[:digit:]]{1}\.+[[:digit:]]+\.+[[:digit:]]+")
-</code></pre></div>        </div>
-      </li>
-      <li>download the latest Forge files from cardforge.org:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -O "https://releases.cardforge.org/forge/forge-installer/$FORGE_LATEST/forge-installer-$FORGE_LATEST.tar.bz2"
-curl -O "https://releases.cardforge.org/forge/forge-installer/$FORGE_LATEST/forge-installer-$FORGE_LATEST.tar.bz2.md5"
-</code></pre></div>        </div>
-      </li>
-      <li>after downloading the files, check hashes:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>echo "$(cat forge-installer-$FORGE_LATEST.tar.bz2.md5) forge-installer-$FORGE_LATEST.tar.bz2" | md5sum -c
-</code></pre></div>        </div>
-      </li>
-    </ul>
+    <p>Manually download the <code class="language-plaintext highlighter-rouge">.tar.bz2</code> compressed archive to your downloads directory.</p>
 
     <p>Once you have downloaded the tarball, extract it to a directory of your liking. Personally, I like to store such applications on a directory called <code class="language-plaintext highlighter-rouge">Applications</code> under my user’s <code class="language-plaintext highlighter-rouge">$HOME</code> (e.g., <code class="language-plaintext highlighter-rouge">/home/cgomesu/Applications/</code>):</p>
 
     <ul>
-      <li>create an Applications dir for the current user if it doesn’t exist:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>if [ ! -d "$HOME/Applications/" ]; then mkdir "$HOME/Applications"; fi
-cd "$HOME/Applications/"
-</code></pre></div>        </div>
-      </li>
-      <li>extract the tarball into a subdir called forge-gui:
-        <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mkdir forge-gui
-tar -xvf "$HOME/Downloads/forge-installer-$FORGE_LATEST.tar.bz2" -C ./forge-gui/
-</code></pre></div>        </div>
+      <li>
+        <p>create an Applications dir for Forge and extract the tarball:</p>
 
-        <p class="notice--warning">If you have not declared and initialized a <code class="language-plaintext highlighter-rouge">FORGE_LATEST</code> variable before, then just edit the name of the tarball to match yours before running the command above.</p>
+        <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  <span class="nv">FORGE_DIR</span><span class="o">=</span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/Applications/forge-gui/"</span>
+  <span class="nb">mkdir</span> <span class="nt">-p</span> <span class="s2">"</span><span class="nv">$FORGE_DIR</span><span class="s2">"</span>
+  <span class="nb">tar</span> <span class="nt">-xvf</span> forge-installer-<span class="k">*</span>.tar.bz2 <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$FORGE_DIR</span><span class="s2">"</span>
+</code></pre></div>        </div>
       </li>
     </ul>
 

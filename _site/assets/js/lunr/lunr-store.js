@@ -90,7 +90,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Forge and XMage: The best free and open source rules engines for 'Magic: the Gathering'",
-        "excerpt":"Changelog Jan 18th, 2025: Updated forge installer broken URLs. Dec 31st, 2023: Small update to fix typo in Forge’s installation section. Everything else seems to be up-to-date. Feb 1st, 2023: I updated the XMage installation instructions to match the beta client instructions. This was necessary because the domain xmage.de has...","categories": ["blog"],
+        "excerpt":"Changelog Nov 28th, 2026: Updated forge installer broken URLs once again and added link to the official website just in case. Jan 18th, 2025: Updated forge installer broken URLs. Dec 31st, 2023: Small update to fix typo in Forge’s installation section. Everything else seems to be up-to-date. Feb 1st, 2023:...","categories": ["blog"],
         "tags": ["mtg","magic","foss","open","free","java","game","forge","xmage"],
         "url": "http://localhost:4000/blog/forge-xmage-mtg/",
         "teaser": null

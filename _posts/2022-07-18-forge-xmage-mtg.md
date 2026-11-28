@@ -11,8 +11,10 @@ toc_icon: "list"
 ---
 
 # Changelog
-**Jan 18th, 2025**: Updated forge installer broken URLs.
+**Nov 28th, 2026**: Updated forge installer broken URLs once again and added link to the official website just in case.
 {:.notice--success }
+**Jan 18th, 2025**: Updated forge installer broken URLs.
+{:.notice--info }
 **Dec 31st, 2023**: Small update to fix typo in Forge's installation section. Everything else seems to be up-to-date.
 {:.notice--info }
 **Feb 1st, 2023**: I updated the [XMage installation instructions](#installation-1) to match the *beta* client instructions. This was necessary because the domain `xmage.de` has been offline for quite some time now, and the best alternative is to use the `xmage.today` domain, which hosts the beta client and a few public servers.
@@ -165,49 +167,24 @@ For information about how to install JRE and Forge, take a look at the next sect
 
 - **Download and install Forge**
 
-  Forge for desktop has **stable** and **snapshot** releases.  As the name suggests, snapshot are edge releases that contain the latest changes from source that have not been thoroughly tested, while stable releases contain changes that have been tested before. Most users should favor the **stable release** over snapshot. The stable desktop releases can be found at the following website:
+  The [official Forge website](https://card-forge.github.io/forge/) contains up-to-date instructions on how to install the application, in case the following instructions stop working for any reason.
+  {:.notice--info}
 
-  - [https://releases.cardforge.org/forge/forge-gui-desktop/](https://releases.cardforge.org/forge/forge-gui-desktop/)
+  Forge for desktop has **stable** and **snapshot** releases.  As the name suggests, snapshot are edge releases that contain the latest changes from source that have not been thoroughly tested, while stable releases contain changes that have been tested before. Most users should favor the **stable release** over snapshot. Both releases can be found at the following website:
 
-  then look for the latest release version (e.g., `1.6.53`), which you can check by looking at the dates or comparing against the [tags in the official repository](https://github.com/Card-Forge/forge/tags), and download then the associated `.tar.bz2` (and optionally, its `.md5` hash to make sure the downloaded file matches the remote). Alternatively, you might want to try the following to download the latest Forge tarball and hash via terminal:
+  - [https://github.com/Card-Forge/forge/releases/latest](https://github.com/Card-Forge/forge/releases/latest)
 
-    - make sure `curl` and `jq` are installed:
-      ```
-      sudo apt install curl jq
-      ```
-    - move into this user's Downloads dir:
-      ```
-      cd ~/Downloads/
-      ```
-    - create a variable that stores de latest Forge version, according to the github repo:
-      ```
-      FORGE_LATEST=$(curl https://api.github.com/repos/Card-Forge/forge/tags | jq -r '.[0].name' | grep -oE "[[:digit:]]{1}\.+[[:digit:]]+\.+[[:digit:]]+")
-      ```
-    - download the latest Forge files from cardforge.org:
-      ```
-      curl -O "https://releases.cardforge.org/forge/forge-installer/$FORGE_LATEST/forge-installer-$FORGE_LATEST.tar.bz2"
-      curl -O "https://releases.cardforge.org/forge/forge-installer/$FORGE_LATEST/forge-installer-$FORGE_LATEST.tar.bz2.md5"
-      ```
-    - after downloading the files, check hashes:
-      ```
-      echo "$(cat forge-installer-$FORGE_LATEST.tar.bz2.md5) forge-installer-$FORGE_LATEST.tar.bz2" | md5sum -c
-      ```
+  Manually download the `.tar.bz2` compressed archive to your downloads directory.
 
   Once you have downloaded the tarball, extract it to a directory of your liking. Personally, I like to store such applications on a directory called `Applications` under my user's `$HOME` (e.g., `/home/cgomesu/Applications/`):
 
-    - create an Applications dir for the current user if it doesn't exist:
-      ```
-      if [ ! -d "$HOME/Applications/" ]; then mkdir "$HOME/Applications"; fi
-      cd "$HOME/Applications/"
-      ```
-    - extract the tarball into a subdir called forge-gui:
-      ```
-      mkdir forge-gui
-      tar -xvf "$HOME/Downloads/forge-installer-$FORGE_LATEST.tar.bz2" -C ./forge-gui/
-      ```
+  - create an Applications dir for Forge and extract the tarball:
 
-      If you have not declared and initialized a `FORGE_LATEST` variable before, then just edit the name of the tarball to match yours before running the command above.
-      {:.notice--warning}
+      ```sh
+      FORGE_DIR="$HOME/Applications/forge-gui/"
+      mkdir -p "$FORGE_DIR"
+      tar -xvf forge-installer-*.tar.bz2 -C "$FORGE_DIR"
+      ```
 
   Now move into the newly created `forge-gui` dir
   ```
