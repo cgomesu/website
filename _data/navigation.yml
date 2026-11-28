@@ -8,8 +8,11 @@ main:
     url: "/contact/"
   - title: "MtG"
     url: "/mtg/"
-  - title: "Publications"
-    url: "/publications/"
+    # previously, "Publications"
+  - title: "Research"
+    # url: "/publications/"
+    url: "https://orcid.org/0000-0001-8383-7807"
+    # target: _blank
   - title: "Projects"
     url: "/projects/"
   - title: "Donations"
