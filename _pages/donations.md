@@ -19,4 +19,3 @@ intro:
 - **Pix**: ```f5ae0d17-c278-4d2d-8fb1-be552f75a2dc```
 - **Ko-fi**: [ko-fi.com/cgomesu](https://ko-fi.com/cgomesu)
 - **Bitcoin**: ```{{ author.btc }}```
-- **Litecoin**: ```{{ author.ltc }}```
